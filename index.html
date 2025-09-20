@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, maximum-scale=1.0">
+    <title>Snake Games 🐍</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="welcome-message">
+            <h2>¡Bienvenidos a mi juego!</h2>
+            <p>Espero les guste, atte: Luis Pretell</p>
+        </div>
+
+        <h1>Snake Games</h1>
+
+        <div id="start-screen" class="screen active">
+            <h2>Ingresa tu nombre</h2>
+            <input type="text" id="playerName" placeholder="Tu nombre" maxlength="15">
+            <button id="startButton">Comenzar a Jugar</button>
+        </div>
+
+        <div id="character-select-screen" class="screen">
+            <h2>Elige tu Personaje</h2>
+            <div class="character-options-container">
+                <div class="character-options">
+                    <button class="char-btn" data-char="snake">🐍 Serpiente</button>
+                    <button class="char-btn" data-char="frog">🐸 Rana</button>
+                    <button class="char-btn" data-char="rabbit">🐰 Conejo</button>
+                    <button class="char-btn" data-char="tiger">🐯 Tigre</button>
+                </div>
+                <div class="character-options">
+                    <button class="char-btn" data-char="butterfly">🦋 Mariposa</button>
+                    <button class="char-btn" data-char="bee">🐝 Abeja</button>
+                    <button class="char-btn" data-char="cat">🐱 Gato</button>
+                    <button class="char-btn" data-char="dog">🐶 Perro</button>
+                </div>
+            </div>
+            <h2>Elige un Color</h2>
+            <div class="color-options">
+                <input type="color" id="playerColor" value="#00ffc8">
+            </div>
+            <button id="startGameButton">Jugar</button>
+        </div>
+
+        <div id="game-screen" class="screen">
+            <p class="player-info">Jugador: <span id="playerNameDisplay"></span></p>
+            <canvas id="gameCanvas"></canvas>
+            <div class="score-container">
+                <p>Puntuación: <span id="score">0</span></p>
+            </div>
+            <div class="controls-mobile">
+                <button id="up-btn" class="control-btn">⬆️</button>
+                <div class="horizontal-controls">
+                    <button id="left-btn" class="control-btn">⬅️</button>
+                    <button id="right-btn" class="control-btn">➡️</button>
+                </div>
+                <button id="down-btn" class="control-btn">⬇️</button>
+            </div>
+        </div>
+    </div>
+    
+    <div class="leaderboard-container">
+        <h2>🏆 Top Puntajes</h2>
+        <ol id="leaderboard-list"></ol>
+        <button id="reset-leaderboard-btn">Reiniciar Récords</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
